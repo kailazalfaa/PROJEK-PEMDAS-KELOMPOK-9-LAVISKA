@@ -2,16 +2,17 @@
 Aplikasi desktop berbasis GUI menggunakan bahasa pemrograman Python untuk menampilkan katalog pakaian wanita, menyaring kategori koleksi, mengelola keranjang belanja, serta mencatat riwayat penjualan secara otomatis.
 
 ## Fitur Aplikasi
-- Halaman pembuka yang dilengkapi tombol navigasi menuju katalog utama
-- Filter kategori pakaian berdasarkan tab *Semua koleksi, *Atasan, dan Bawahan*
+- Halaman pembuka yang dilengkapi tombol navigasi menuju halaman login
+- Sistem autentikasi pengguna (Login dan Buat Akun Baru) dengan penyimpanan data akun ke dalam file `akun.txt` (dilengkapi akun bawaan `admin` / `12345` apabila file belum tersedia)
+- Filter kategori pakaian berdasarkan tab *Semua koleksi*, *Atasan*, dan *Bawahan*
 - Tampilan 24 produk pakaian yang dapat di-scroll, lengkap dengan gambar, nama, kategori, harga, ukuran (ALL SIZE), serta tombol aksi
 - Jendela pop-up detail produk untuk memilih aksi *Beli Sekarang* atau *+ Masukkan Keranjang*
 - Ikon keranjang di pojok kanan atas dengan indikator jumlah barang yang tersimpan
-- Penyimpanan data keranjang ke dalam file keranjang.txt sehingga daftar belanja tidak hilang saat aplikasi ditutup
+- Penyimpanan data keranjang ke dalam file `keranjang.txt` sehingga daftar belanja tidak hilang saat aplikasi ditutup
 - Pemilihan item tertentu di dalam keranjang menggunakan tombol bulat dengan perhitungan total barang dan harga yang terhitung secara otomatis
-- Penghapusan item yang batal dibeli dari daftar keranjang melalui tombol hapus (×)
-- Tampilan struk pembayaran otomatis setelah transaksi selesai, memuat tanggal dan waktu transaksi, rincian produk (nama, ukuran, dan harga), serta total pembayaran
-- Pencatatan otomatis produk yang sudah terjual ke dalam file terjual.txt sehingga produk tersebut tidak lagi muncul di katalog
+- Penghapusan item yang batal dibeli dari daftar keranjang melalui tombol hapus (✕)
+- Tampilan struk pembayaran otomatis setelah transaksi selesai, memuat nama pembeli, tanggal dan waktu transaksi, rincian produk (nama, ukuran, dan harga), serta total pembayaran
+- Pencatatan otomatis produk yang sudah terjual beserta identitas pembeli ke dalam file `terjual.txt` sehingga produk tersebut tidak lagi muncul di katalog
 
 ## Cara Menjalankan
 1. Instal library Pillow melalui terminal atau CMD:
